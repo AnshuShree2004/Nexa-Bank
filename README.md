@@ -1,2 +1,2 @@
-# Nexa-Bank
-bank
+# Nexa-Bank-project
+bank management project

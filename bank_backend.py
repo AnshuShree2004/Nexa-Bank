@@ -127,7 +127,7 @@ class Bank:
             "transactions": old.get("transactions", []),
         }
 
-       old_balance = old.get("balance_paise")
+  old_balance = old.get("balance_paise")
   if old_balance is None:
             old_balance = old.get("Balance", 0)
             account["balance_paise"] = self._to_paise(old_balance, allow_zero=True)

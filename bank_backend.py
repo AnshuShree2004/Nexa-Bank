@@ -127,8 +127,8 @@ class Bank:
             "transactions": old.get("transactions", []),
         }
 
-  old_balance = old.get("balance_paise")
-  if old_balance is None:
+        old_balance = old.get("balance_paise")
+        if old_balance is None:
             old_balance = old.get("Balance", 0)
             account["balance_paise"] = self._to_paise(old_balance, allow_zero=True)
             changed = True
@@ -164,8 +164,7 @@ class Bank:
 
     # ---------- Validation and helpers ----------
 
-   
-  @staticmethod
+    @staticmethod
     def _to_paise(amount: Any, allow_zero: bool = False) -> int:
         try:
             value = Decimal(str(amount))
